@@ -1,0 +1,11 @@
+1. What did you set out to do, based on your proposal?
+I set out to create the Player and Card classes, set up the ArrayList and HashMap to store players, and build a basic console menu to register and look up players.
+
+2. What were you able to accomplish?
+I wrote Player.java, Card.java, and Main.java so users can register accounts, look up players by username, and save/load player chip balances and wins to players.txt.
+
+3. What are your next steps?
+Next, I will add the LinkedList bonus queue, the ArrayDeque card deck and Blackjack game, and my custom insertionSort leaderboard.
+
+4. Do you have any questions?
+Does saving player names, chips, and wins to a players.txt file on exit work for saving players and their rewards?
