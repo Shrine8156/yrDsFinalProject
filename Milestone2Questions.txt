@@ -1,0 +1,11 @@
+1. What did you set out to do, based on your proposal?
+I set out to add the LinkedList cashier bonus queue, the ArrayDeque card deck stack and Blackjack game, and my custom insertionSort leaderboard so all four features in my proposal are working.
+
+2. What were you able to accomplish?
+I finished implementing all four features in Main.java. Players can now join and claim bonuses from the FIFO LinkedList queue, play Blackjack dealt from the ArrayDeque stack, and view the chip rankings sorted by my custom insertionSort method.
+
+3. What are your next steps?
+Next, I will test edge cases (empty bonus queue, invalid bets, and zero chips), use AI to generate the Javadocs and README.md, and save screenshots of my AI interactions in my GitHub repository.
+
+4. Do you have any questions?
+No questions.
